@@ -1,8 +1,8 @@
 <?php
 
 $host = "localhost";
-$username = "root";
-$password = "";
+$username = "username";
+$password = "passward";
 $database = "vehicle_assist";
 $port = 3307;
 
