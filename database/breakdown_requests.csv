@@ -1,0 +1,3 @@
+﻿id,user_id,vehicle_id,problem_type,description,location,request_date,status,mechanic_id,service_charge,payment_status,completed_at
+1,1,2,Flat Tyre,My front tyre is punctured...,"MP Nagar, Bhopal",2026-09-14 18:30:32,Completed,1,0.0,Pending,
+2,2,3,Engine Problem,car not starting ...,TT Nagar Bhopal,2026-09-14 21:19:32,Completed,1,600.0,Paid,

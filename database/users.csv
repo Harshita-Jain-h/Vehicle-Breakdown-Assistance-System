@@ -1,0 +1,3 @@
+﻿id,name,email,password,phone,address,created_at
+1,john,john@example.com,$2y$10$P6QpIwK2aya4za6CTYw9oe9uwzvovbWkp46JKw4GnWRaXEHp5iHNm,9876543210,bhopal,2026-09-14 17:31:15
+2,John Doe,john@gmail.com,$2y$10$hncXGFsYw7gjdc26k9HaIu22XkpZ034GkMk.pktR0S7XcQYlx8o8G,9638527410,"MP Nagar, Bhopal",2026-09-14 21:16:54
